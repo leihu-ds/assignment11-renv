@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Ruserdata
+
+renv/library/
+
+.DS_Store
